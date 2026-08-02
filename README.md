@@ -15,7 +15,7 @@
 -  Portfolio: https://fakhriaditiarahman.vercel.app/
 -  Instagram: https://www.instagram.com/fvkhriar/
 -  LinkedIn: https://www.linkedin.com/in/fakhri-aditia-rahman-36b54229b/
-- 📧 Email: fakhriaditiarahman12@gmail.com
+-  Email: fakhriaditiarahman12@gmail.com
 
 
 ⭐️ Feel free to check out my repositories and give a star!
